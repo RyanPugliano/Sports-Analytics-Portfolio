@@ -7,10 +7,10 @@ No real data is included in this repository. The files were provided with the co
 - **Subject pitcher:** a fictional player (`Marcus Steele`, `fictional_composite = True`). Not real player data.
 
 ## Expected files (place in `data/raw/`)
-| File | Description |
-|---|---|
-| `pitcher_comparable_seasons.csv` | One row per pitcher-season, 2005–2017 |
-| `subject_pitcher_history.csv` | Season history of the fictional subject pitcher |
+| File | Description | Inclusion Status |
+|---|---|---|
+| `pitcher_comparable_seasons.csv` | One row per pitcher-season, 2005–2017 | Not Included |
+| `subject_pitcher_history.csv` | Season history of the fictional subject pitcher | Included |
 
 ## Schema: pitcher_comparable_seasons.csv
 
