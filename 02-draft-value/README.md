@@ -4,7 +4,7 @@
 
 **Answer:** Trade down from #9 to #26 and take the 2027 second-round pick, provided a first-round EDGE rusher is projected to be available at #26. Trading down beat holding by about 6.8 value points, and trading up cost roughly 21–26.
 
-*This is an illustrative case study. Teams and scenarios are fictional.*
+*This is an illustrative case study. The trading partner and scenario are fictional; the analysis uses real historical draft data.*
 
 ## Contents
 - [`memo.pdf`](memo.pdf): decision memo for a general manager
@@ -35,11 +35,11 @@ A team holds pick #9. A rival offers pick #26 plus its 2027 second-round pick (e
 
 ## Limitations
 - AV is an imperfect measure of player performance. It is based on team performance and statistics, so it can overlook good players with minimal counting stats or players on bad teams.
-- Value doesn't add a factor for positional needs being available at the position.
+- The value curve ignores position, so it can't say whether a player at a position of need, like EDGE or QB, will be available at a given pick.
 - Only picks with 10+ seasons since their draft are included.
 
 ## Reproduce
-1. Install the dependencies: `pip install -r requirements.txt` (Tested with Python [version].)
+1. Install the dependencies: `pip install -r requirements.txt` (Tested with Python 3.13.18.)
 2. Obtain the data as described in [`data/README.md`](data/README.md) and place it in `data/raw/`.
 3. Run the notebook from this folder:
    ```bash
