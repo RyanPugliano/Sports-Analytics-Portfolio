@@ -1,6 +1,6 @@
 # Data
 
-No real data is included in this repository. The files were provided with the course and are described here so the analysis can be reproduced with the same or equivalent data.
+Third-party data is not included in this repository. The files below were provided with the course and are described so the analysis can be reproduced with the same or equivalent data.
 
 ## Sources
 - **Comparable pitchers:** Pitching and People tables from the Lahman Baseball Database (Sean Lahman / SABR), loaded from the `cdalzell/Lahman` GitHub mirror. Accessed 2026-08-25.
@@ -46,4 +46,4 @@ No real data is included in this repository. The files were provided with the co
 3. Mark as available if IP ≥ 150 in each of the next two seasons.
 4. Exclude 2018–2019 (two-year window overlaps 2020).
 
-Lahman data is licensed CC BY-SA 3.0 (verify at the source). The data is not redistributed here.
+Lahman data is licensed CC BY-SA 3.0 (verify at the source). The Lahman data is not redistributed here.
