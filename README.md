@@ -49,15 +49,15 @@ Data is described, not included. See each project's `data/README.md` for sources
 
 ## Data and licensing
 
-No source data is included in this repository. Each project's `data/README.md` lists the original source, access date, expected files, and schema.
+Source data from third-party databases is not included in this repository. The one data file that is included is the fictional subject pitcher in the availability project. Each project's `data/README.md` lists the original source, access date, expected files, and schema.
 
 - **Code:** MIT License (see `LICENSE`).
 - **Memos and figures:** © Ryan Pugliano, all rights reserved.
 - **Baseball data:** Lahman Baseball Database (Sean Lahman / SABR).
 - **Draft data:** public NFL draft data via nflverse (based on Pro-Football-Reference).
-- **Subject pitcher:** a fictional composite, not real player data.
+- **Subject pitcher:** a fictional composite created by the course instructor, not real player data.
 
-Scenarios, teams, and names in the memos are illustrative.
+The subject pitcher in the availability case and the trading partner in the draft case are fictional, though both analyses use real historical data. The expected-wins case analyzes real public statistics of the St. Louis Cardinals as a student exercise and is not affiliated with or endorsed by any club.
 
 ## Notes
 
