@@ -27,10 +27,10 @@
 ## Limitations
 - The model uses only runs scored and allowed. It ignores injuries, free agency, strength of schedule, and how runs were distributed across games.
 - The fitted exponent comes from roughly nine full 162-game seasons, so more data could refine it.
-- The forecast range rests on [8] comparable teams. That's too few to be precise.
+- The forecast range rests on 8 comparable teams. That's too few to be precise.
 
 ## Reproduce
-1. Install the dependencies: `pip install -r requirements.txt` (Tested with Python [version].)
+1. Install the dependencies: `pip install -r requirements.txt` (Tested with Python 3.13.18.)
 2. Obtain the data as described in [`data/README.md`](data/README.md) and place `mlb_pathway.csv` in `data/raw/`.
 3. Run the notebook from this folder:
    ```bash
