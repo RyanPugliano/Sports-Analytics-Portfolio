@@ -19,7 +19,7 @@
 
 ## Key results
 - The Cardinals' +7 win gap was the largest of the 30 teams in 2024.
-- Of the comparable teams, almost all won fewer games the next year (only one stayed even).
+- Of the 8 comparable teams, almost all won fewer games the next year (only one stayed even).
 - On average, they won 1.25 fewer games than their prior-season expected wins, so the forecast is about 75.
 - About 75% of comparable teams finished within 10 wins of that expected total, giving a 65–85 range.
 - The fitted exponent (1.833) is essentially the same as the standard 1.83.
