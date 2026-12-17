@@ -8,7 +8,7 @@ NFL draft picks from the `draft_picks` release in the `nflverse/nflverse-data` r
 ## How to obtain
 This file is an extract of the nflverse `draft_picks` data prepared for the course, with draft classes from 2000-2020.
 
-## Schema: historical_draft_outcomes.csv
+## Schema: historical_draft_outcomes.csv (belongs in 02-draft-value/data/raw/)
 
 | Column | Type | Meaning |
 |---|---|---|
