@@ -36,5 +36,6 @@ The `data/raw/` folder doesn't exist in a fresh clone. Create it inside the `02-
 
 ## Processing
 1. Keep picks with 10+ seasons since the draft ("mature" careers).
-2. Fit an exponential decay curve (and a 9-pick moving average as a check).
-3. Value each decision against holding the pick.
+2. Compute average career weighted AV for each pick number.
+3. 3. Fit an exponential decay curve (and a 9-pick moving average as a check).
+4. Value each decision against holding the pick.
